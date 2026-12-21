@@ -22,6 +22,8 @@ _Reconcile the Open set every session. Never edit the Log._
 
 ## Log   (append-only — newest first)
 
+- 2026-12-21 — Nelnovate security update: python-multipart >=0.0.9 -> >=0.0.31 in backend/requirements.txt. Only versions and lockfiles changed and nothing was run, so this repo's own checks are the test. — shipped
+
 - 2026-12-15 — saved cars: GET /api/vehicles (with manual counts) and DELETE /api/vehicles/{id} (removes its manuals too), plus a "My cars" list on the opening screen. 4 backend tests; the page code is not covered by any test and not yet seen in a browser. Chat history is still not saved. Server data is one shared list (no per-user accounts) — must be addressed before any shared deployment.
 
 - 2026-12-15 — retrieval: added stopword filtering to the BM25 tokenizer. Measured by BM25 top-6 on the real Bolt manual vs baseline/qa.json: positives 9/10 -> 10/10 (brake warning light now rank 4; jump-start 2 -> 1; one-pedal 4 -> 3; but trailer-towing 1 -> 3, still hit). Cannot see the agent's answers/citations (no API key yet), and top-6 recall is not the card's citation metric.
